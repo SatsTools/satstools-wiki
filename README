@@ -2,18 +2,19 @@
 
 Documentation, tool logic, and Bitcoin education resources for SatsTools.
 
-## Purpose
+> Part of the SatsTools public GitHub presence. 🧭
 
-This repository contains:
-- explanations of SatsTools tools
-- Bitcoin and Lightning educational content
-- technical notes and calculations
-- guides for users and contributors
+## Purpose
+This repository serves as the central knowledge base for the SatsTools ecosystem. It contains:
+- Detailed technical logic for our Bitcoin calculators.
+- Educational content about Bitcoin and the Lightning Network.
+- User guides and FAQs for the SatsTools suite.
+- Research papers and documentation in EN, ES, and PT.
 
 ## About SatsTools
+SatsTools builds free, high-performance Bitcoin and Lightning utilities for the global stacker. Our mission is to provide privacy-focused, real-time tools for everyone from solo miners to daily stackers.
 
-SatsTools builds free Bitcoin and Lightning utilities for the global stacker, with support for EN, ES, and PT.
-
-## Main Website
-
-https://satstools.com
+## Connect with us
+- **Official Website:** [satstools.com](https://satstools.com)
+- **X (Twitter):** [@SatsTools](https://x.com/SatsTools)
+- **Nostr:** `npub1wvwae5sy530mfkwhf74enyw0hqv6n4ll96ew0e8ag0lzrm4d8wvsrxrt7v`
